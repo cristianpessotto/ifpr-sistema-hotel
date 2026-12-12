@@ -19,6 +19,8 @@ O projeto consiste em um CRUD simples para desktop, desenvolvido como trabalho f
 
 ![Telas de pré visualização do sistema](assets/images/preview.png)
 
+[Clique aqui](https://drive.google.com/file/d/1VImisInTr1B72kG3ExF9zjo-mqReeFuI/view) para ver um vídeo demonstrativo 📺
+
 ## Como executar
 
 Por ser um projeto Maven, não depende de Editor/IDE para ser executado. Você consegue rodar ele com as instruções abaixo:
