@@ -1,0 +1,123 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "maven: wrapper",
+            "detail": "Gera/atualiza o Maven Wrapper (exige Maven instalado)",
+            "type": "shell",
+            "command": "mvn",
+            "args": [ "wrapper:wrapper" ],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true
+            },
+            "problemMatcher": [ ]
+        },
+        {
+            "label": "maven: clean",
+            "detail": "Remove a pasta target",
+            "type": "shell",
+            "command": "./mvnw",
+            "windows": { "command": "./mvnw.cmd" },
+            "args": [ "clean" ],
+            "group": "build",
+            "presentation": {
+                "reveal": "silent",
+                "clear": true
+            },
+            "problemMatcher": [ ]
+        },
+        {
+            "label": "maven: compile",
+            "detail": "Compila o projeto para target/classes",
+            "type": "shell",
+            "command": "./mvnw",
+            "windows": { "command": "./mvnw.cmd" },
+            "args": [ "compile" ],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "clear": true
+            },
+            "problemMatcher": [ ]
+        },
+        {
+            "label": "maven: test",
+            "detail": "Executa os testes unitários",
+            "type": "shell",
+            "command": "./mvnw",
+            "windows": { "command": "./mvnw.cmd" },
+            "args": [ "clean", "test" ],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true,
+                "focus": true
+            },
+            "problemMatcher": [ ]
+        },
+        {
+            "label": "maven: package",
+            "detail": "Limpa, testa e gera target/SistemaHotel.jar",
+            "type": "shell",
+            "command": "./mvnw",
+            "windows": { "command": "./mvnw.cmd" },
+            "args": [ "clean", "package" ],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "clear": true
+            },
+            "problemMatcher": [ ]
+        },
+        {
+            "label": "maven: package (sem testes)",
+            "detail": "Limpa e gera target/SistemaHotel.jar",
+            "type": "shell",
+            "command": "./mvnw",
+            "windows": { "command": "./mvnw.cmd" },
+            "args": [ "clean", "package", "-DskipTests" ],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "clear": true
+            },
+            "problemMatcher": [ ]
+        },
+        {
+            "label": "maven: run",
+            "detail": "Testa, empacota e executa o JAR",
+            "type": "shell",
+            "command": "java",
+            "args": [ "-jar", "target/SistemaHotel.jar" ],
+            "dependsOn": "maven: package",
+            "group": "build",
+            "options": { "cwd": "${workspaceFolder}" },
+            "presentation": {
+                "reveal": "always",
+                "clear": true,
+                "focus": true
+            },
+            "problemMatcher": [ ]
+        },
+        {
+            "label": "maven: run  (sem testes)",
+            "detail": "Empacota e executa o JAR",
+            "type": "shell",
+            "command": "java",
+            "args": [ "-jar", "target/SistemaHotel.jar" ],
+            "dependsOn": "maven: package (sem testes)",
+            "group": "build",
+            "options": { "cwd": "${workspaceFolder}" },
+            "presentation": {
+                "reveal": "always",
+                "clear": true,
+                "focus": true
+            },
+            "problemMatcher": [ ]
+        }
+    ]
+}

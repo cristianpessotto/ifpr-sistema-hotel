@@ -1,0 +1,22 @@
+{
+    "[java]": {
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "always"
+        },
+        "editor.defaultFormatter": "redhat.java",
+        "editor.rulers": [
+            100
+        ]
+    },
+    "editor.formatOnSave": true,
+    "explorer.compactFolders": true,
+    "files.autoSave": "afterDelay",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.debug.settings.onBuildFailureProceed": true,
+    "java.debug.settings.vmArgs": "--enable-native-access=ALL-UNNAMED",
+    "java.format.settings.profile": "AllmanStyle",
+    "java.format.settings.url": ".vscode/java-formatter.xml",
+    "search.exclude": {
+        "**/target": true
+    }
+}
